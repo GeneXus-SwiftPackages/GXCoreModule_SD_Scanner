@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXCoreModule_SD_ScannerWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXCoreModule_SD_ScannerWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXCoreModule_SD_Scanner",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Scanner-5.0.0.xcframework.zip",
-			checksum: "8faa97d43fc6cb3655310009207b2e4adb58e2d8258ebd2f811fcb79214b696a"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXCoreModule_SD_Scanner-5.0.4.xcframework.zip",
+			checksum: "1b48c7759a98cd0dda1bdcb14cfa3ea8f254d89f714bd186b61e6138b5529cfb"
 		)
 	]
 )
